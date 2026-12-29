@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (reset=0 enable=1 a=1 b=1),1,1,pass,simulation_log.jpg
+T02,Missing input (input_a = x),x,x,pass,simulation_log.jpg
+T03,Constraint violation (enable=1 during reset),0,0,pass,simulation_log.jpg
